@@ -1,0 +1,8 @@
+Hello world. This is the first line.
+你好，世界。这是第一行。
+
+Python is a powerful language.
+Python 是一门强大的语言。
+
+Learning Python is fun!
+学习 Python 很有趣！
