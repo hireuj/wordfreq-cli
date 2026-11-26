@@ -19,6 +19,7 @@ def parse_args():
     parser.add_argument(
         "--min-len", type=int, default=1, help="过滤长度小于 N 的词（默认 1）"
     )
+    parser.add_argument("--json", action="store_true", help="以 JSON 格式输出")
     return parser.parse_args()
 
 
