@@ -1,1 +1,2 @@
-# wordfreq-cli（主线版）
+# wordfreq-cli
+
